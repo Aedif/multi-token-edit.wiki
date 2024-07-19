@@ -3,6 +3,8 @@ Mass Edit expands the core Select Tool capaiblities by:
 - Enabling it for AmbientLights, AmbientSounds and MeasuredTemplates
 - Fixing it for Notes
 - Improving it for Regions
+  - Drag & Drop
+  - Rotate (Rectangles & Polygons)
 
 ### AmbientLight, AmbientSound, MeasuredTemplate
 
