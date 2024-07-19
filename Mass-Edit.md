@@ -1,4 +1,4 @@
-Welcome to the Mass Edit wiki!
+Welcome to the Baileywiki Mass Edit wiki!
 
 Check out links bellow to explore module features.
 
