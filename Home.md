@@ -11,3 +11,4 @@ Check out links bellow to explore module features.
 - [[Brush]]
 - [[Macro Generator]]
 - [[Select Tool]]
+- [[Linker]]
