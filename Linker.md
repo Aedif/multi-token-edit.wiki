@@ -12,7 +12,7 @@ If the menu is opened without any selected placeables, then the menu will displa
 
 If you do have placeables selected, only links for those placeables will be shown.
 
-## Creaitng a Link
+## Creaitng Links
 
 A link node is created via a `Dobule-Click` on any empty point within the window. 
 
@@ -26,4 +26,13 @@ https://github.com/user-attachments/assets/e9b40bcc-f938-477c-b4e1-b1deb0bb308d
 Placeables can also be attached from across multiple layers via the `Attach Multi-Layer Select to Link` control.
 
 https://github.com/user-attachments/assets/75d2ea21-e692-4653-b147-32585110a15d
+
+## Removing Links
+
+Links can be removed in three ways
+- Selecting a linked placeable and using the `Remove all links from selected placeables` control in the left control pane
+- `Right-Clicking` a placeable node; removes the link for just the clicked placeable
+- `Right-Clicking` a link node; removes the link for all connected placeables
+
+https://github.com/user-attachments/assets/ee94367b-99d1-4211-abee-e4681667a8f4
 
