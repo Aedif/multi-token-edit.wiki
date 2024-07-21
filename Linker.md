@@ -55,4 +55,13 @@ https://github.com/user-attachments/assets/7a130222-b312-4fc5-a96a-f6b855797ddf
 
 https://github.com/user-attachments/assets/6eac2d17-a32c-4b8e-a69a-fa8230a647b2
 
+### Change Link Type
+
+There are two methods of changing link types
+
+- One at a time by `Left-Clicking` the edge connecting a placeable node to a link node
+- En masse using `Cycle` control within the left control pane with a link node selected
+
+https://github.com/user-attachments/assets/a139f298-c727-4e19-ad27-2bbecf728644
+
 
