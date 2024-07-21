@@ -1,6 +1,6 @@
-Mass Edit allows you to link placeable together thus keeping them together at relatively positions to one another whenever you move or rotate them.
+Mass Edit allows you to link placeables together thus keeping them together at relative positions to one another whenever you move or rotate them.
 
-Linking is done through a `Linker Menu` from which you can manage links by creating new ones, connecting placeables to them, removing them, and changing link types.
+Linking is done through a `Linker Menu` from which you can manage links by creating new link nodes, connecting placeables to them, removing them, and changing link types.
 
 ![Linker Menu Example](https://github.com/user-attachments/assets/0c03028d-529a-478c-84fd-ee3f3e4b57e9)
 
@@ -20,4 +20,10 @@ Placeable can then be attached by selected them and pressing the `Attach Selecte
 
 https://github.com/user-attachments/assets/e9b40bcc-f938-477c-b4e1-b1deb0bb308d
 
+
+### Multi-Layer Select
+
+Placeables can also be attached from across multiple layers via the `Attach Multi-Layer Select to Link` control.
+
+https://github.com/user-attachments/assets/75d2ea21-e692-4653-b147-32585110a15d
 
