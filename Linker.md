@@ -64,4 +64,14 @@ There are two methods of changing link types
 
 https://github.com/user-attachments/assets/a139f298-c727-4e19-ad27-2bbecf728644
 
+## Delete Linked Placeables
+
+Linked placeables can be deleted all at once using the red trash can control within the `Linker Menu` not requiring you to traverse multiple layers to do so manually.
+
+Simply select any one linked placeable and click the control.
+
+https://github.com/user-attachments/assets/63ff634c-2871-497e-b835-29f52c4768d5
+
+
+
 
