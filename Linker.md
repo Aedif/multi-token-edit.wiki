@@ -36,3 +36,23 @@ Links can be removed in three ways
 
 https://github.com/user-attachments/assets/ee94367b-99d1-4211-abee-e4681667a8f4
 
+## Link Types
+
+There are 3 types of links
+- `TWO_WAY`; placeables move other placeables and respond to them being moved
+- `SEND`; placeables move other placeables but DO NOT respond to them being moved
+- `RECEIVE`; placeable DO NOT move other placeables but respond to them being moved
+
+#### TWO_WAY
+
+https://github.com/user-attachments/assets/52ae7874-d8ea-4198-9c60-be359eb60658
+
+#### SEND
+
+https://github.com/user-attachments/assets/7a130222-b312-4fc5-a96a-f6b855797ddf
+
+#### RECEIVE
+
+https://github.com/user-attachments/assets/6eac2d17-a32c-4b8e-a69a-fa8230a647b2
+
+
