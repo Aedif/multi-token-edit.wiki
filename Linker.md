@@ -1,6 +1,6 @@
 Mass Edit allows you to link placeables together thus keeping them together at relative positions to one another whenever you move or rotate them.
 
-Linking is done through a `Linker Menu` from which you can manage links by creating new link nodes, connecting placeables to them, removing them, and changing link types.
+Linking is performed through a `Linker Menu` from which you can manage links by creating new link nodes, connecting placeables to them, removing them, and changing link types.
 
 ![Linker Menu Example](https://github.com/user-attachments/assets/0c03028d-529a-478c-84fd-ee3f3e4b57e9)
 
@@ -8,15 +8,15 @@ Linking is done through a `Linker Menu` from which you can manage links by creat
 
 Currently the menu can only be accessed via the `Open Linker Menu` keybinding which is set to `Shift+Q` by default.
 
-If the menu is opened without any selected placeables, then the menu will display all links preset on the current scene.
+If the menu is opened without any selected placeables the menu will display all links preset on the current scene.
 
-If you do have placeables selected, only links for those placeables will be shown.
+If placeables are selected then only links for those placeables will be shown.
 
 ## Creaitng Links
 
 A link node is created via a `Dobule-Click` on any empty point within the window. 
 
-Placeable can then be attached by selected them and pressing the `Attach Selected to Link` control in the left pane.
+Placeables can then be attached by selecting them on the canvas and clicking the `Attach Selected to Link` control in the left pane.
 
 https://github.com/user-attachments/assets/e9b40bcc-f938-477c-b4e1-b1deb0bb308d
 
@@ -25,14 +25,16 @@ https://github.com/user-attachments/assets/e9b40bcc-f938-477c-b4e1-b1deb0bb308d
 
 Placeables can also be attached from across multiple layers via the `Attach Multi-Layer Select to Link` control.
 
+Once the the control is clicked the mouse will be transformed into a reticle which can be dragged to select placeables across all layers.
+
 https://github.com/user-attachments/assets/75d2ea21-e692-4653-b147-32585110a15d
 
 ## Removing Links
 
 Links can be removed in three ways
-- Selecting a linked placeable and using the `Remove all links from selected placeables` control in the left control pane
-- `Right-Clicking` a placeable node; removes the link for just the clicked placeable
-- `Right-Clicking` a link node; removes the link for all connected placeables
+- Selecting a linked placeable on the canvas and using the `Remove all links from selected placeables` control in the left control pane
+- `Right-Clicking` a placeable node which removes the link for just the clicked placeable
+- `Right-Clicking` a link node which removes the link for all connected placeables
 
 https://github.com/user-attachments/assets/ee94367b-99d1-4211-abee-e4681667a8f4
 
@@ -41,7 +43,7 @@ https://github.com/user-attachments/assets/ee94367b-99d1-4211-abee-e4681667a8f4
 There are 3 types of links
 - `TWO_WAY`; placeables move other placeables and respond to them being moved
 - `SEND`; placeables move other placeables but DO NOT respond to them being moved
-- `RECEIVE`; placeable DO NOT move other placeables but respond to them being moved
+- `RECEIVE`; placeables DO NOT move other placeables but respond to them being moved
 
 #### TWO_WAY
 
@@ -68,7 +70,7 @@ https://github.com/user-attachments/assets/a139f298-c727-4e19-ad27-2bbecf728644
 
 Linked placeables can be deleted all at once using the red trash can control within the `Linker Menu` not requiring you to traverse multiple layers to do so manually.
 
-Simply select any one linked placeable and click the control.
+Select any one linked placeable on the canvas and click the control.
 
 https://github.com/user-attachments/assets/63ff634c-2871-497e-b835-29f52c4768d5
 
@@ -82,7 +84,7 @@ https://github.com/user-attachments/assets/f13eda0e-4d73-465b-9b25-2984d6ad5f3f
 
 ## Edit Link Label
 
-To help with organisation of more complex links you are able to assign labels to link nodes, which can be done by `Double-Clicking` link nodes.
+To help with organisation of more complex links you are able to assign labels to link nodes. This can be done by `Double-Clicking` link nodes.
 
 https://github.com/user-attachments/assets/427fd3a2-3a95-4524-8377-81c9dd442dd5
 
