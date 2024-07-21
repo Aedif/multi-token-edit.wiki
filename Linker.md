@@ -72,6 +72,18 @@ Simply select any one linked placeable and click the control.
 
 https://github.com/user-attachments/assets/63ff634c-2871-497e-b835-29f52c4768d5
 
+## Link Token Behavior
 
+To faciliate an easy creation of 'vehicles' a new region behavior type is introduced by the module: `Link Token`
+
+This behavior links any token dragged into the region using a `RECEIVE` link, allowing tokens to hop on and off regions.
+
+https://github.com/user-attachments/assets/f13eda0e-4d73-465b-9b25-2984d6ad5f3f
+
+## Edit Link Label
+
+To help with organisation of more complex links you are able to assign labels to link nodes, which can be done by `Double-Clicking` link nodes.
+
+https://github.com/user-attachments/assets/427fd3a2-3a95-4524-8377-81c9dd442dd5
 
 
