@@ -1,4 +1,4 @@
-Mass Edit allows you to link placeables together thus keeping them together at relative positions to one another whenever you move or rotate them.
+Mass Edit allows you to link placeables thus keeping them together at relative positions to one another whenever you move or rotate them.
 
 Linking is performed through a `Linker Menu` from which you can manage links by creating new link nodes, connecting placeables to them, removing them, and changing link types.
 
