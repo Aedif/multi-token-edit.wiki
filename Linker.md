@@ -12,7 +12,7 @@ If the menu is opened without any selected placeables the menu will display all 
 
 If placeables are selected then only links for those placeables will be shown.
 
-## Creaitng Links
+## Creating Links
 
 A link node is created via a `Dobule-Click` on any empty point within the window. 
 
