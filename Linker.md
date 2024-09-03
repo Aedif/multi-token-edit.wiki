@@ -8,7 +8,7 @@ Linking is performed through a `Linker Menu` from which you can manage links by 
 
 Currently the menu can only be accessed via the `Open Linker Menu` keybinding which is set to `Shift+Q` by default.
 
-If the menu is opened without any selected placeables the menu will display all links preset on the current scene.
+If the menu is opened without any selected placeables the menu will display all links present on the current scene.
 
 If placeables are selected then only links for those placeables will be shown.
 
