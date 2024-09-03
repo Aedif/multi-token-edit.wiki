@@ -74,6 +74,8 @@ Select any one linked placeable on the canvas and click the control.
 
 https://github.com/user-attachments/assets/63ff634c-2871-497e-b835-29f52c4768d5
 
+Alternatively `Delete Selected & Linked` control can be used which will accomplish the same thing. It is set to `Shift+Delete` by default.
+
 ## Link Token Behavior
 
 To faciliate an easy creation of 'vehicles' a new region behavior type is introduced by the module: `Link Token`
