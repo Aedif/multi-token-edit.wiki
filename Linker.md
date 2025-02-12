@@ -91,3 +91,20 @@ To help with organisation of more complex links you are able to assign labels to
 https://github.com/user-attachments/assets/427fd3a2-3a95-4524-8377-81c9dd442dd5
 
 
+## Smart/Quick-Linking
+
+Selected placeables can also be linked and un-linked using `L` and `U` keybindings.
+
+![image](https://github.com/user-attachments/assets/4bd28de7-8cbd-41ca-9c1c-e51c758ec583)
+
+When Smart Link (`L`) is pressed a menu will pop-up with the image of the one of the linked placeables. While the menu is open all subsequent uses of Smart Link (`L`) will continue attaching selected placeables to that placeable allowing you to switch between layers and link other placeables to it.
+
+https://github.com/user-attachments/assets/7289e2fb-7db7-4db7-88ca-5de251b75c68
+
+If no placeable is selected when initiating Smart Link (`L`) or Smart Un-Link (`U`) a multi-layer select will be inidiated allowing you drag over multiple placeables across multiple layers and link/un-link all of them at once.
+
+https://github.com/user-attachments/assets/7d2bf67b-e346-4dfb-a9a5-0f6e992f9a38
+
+
+
+
